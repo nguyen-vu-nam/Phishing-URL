@@ -1,0 +1,979 @@
+{
+  "collected_raw": 28915,
+  "old_unique_normalized_urls": 687408,
+  "removed": {
+    "existing_benign": 107,
+    "duplicate_new": 53,
+    "existing_phishing_or_conflict": 3
+  },
+  "accepted": {
+    "urls": 28752,
+    "has_path": 28696,
+    "has_query": 499,
+    "long_80plus": 12277,
+    "long_100plus": 6661,
+    "root_only": 56,
+    "uuid_pattern": 0
+  },
+  "organizations": 60,
+  "hostnames": 90,
+  "by_source_type": {
+    "official_sitemap": 27994,
+    "verified_homepage": 58,
+    "common_crawl_index": 700
+  },
+  "by_organization": {
+    "adidas.com": 602,
+    "adobe.com": 601,
+    "apnews.com": 600,
+    "apple.com": 601,
+    "bbc.com": 750,
+    "booking.com": 601,
+    "cam.ac.uk": 602,
+    "canada.ca": 601,
+    "canonical.com": 601,
+    "cdc.gov": 52,
+    "chatgpt.com": 601,
+    "cloudflare.com": 602,
+    "cnn.com": 602,
+    "coursera.org": 752,
+    "docker.com": 601,
+    "fpt.com": 602,
+    "github.com": 721,
+    "google.com": 602,
+    "google.org": 28,
+    "gov.uk": 601,
+    "harvard.edu": 602,
+    "ikea.com": 27,
+    "intel.com": 600,
+    "khanacademy.org": 1,
+    "kubernetes.io": 601,
+    "mastercard.com": 600,
+    "microsoft.com": 601,
+    "mit.edu": 2,
+    "mozilla.org": 600,
+    "nasa.gov": 601,
+    "netflix.com": 600,
+    "nike.com": 603,
+    "noaa.gov": 600,
+    "nvidia.com": 603,
+    "openai.com": 146,
+    "python.org": 8,
+    "reuters.com": 600,
+    "samsung.com": 602,
+    "signal.org": 601,
+    "spotify.com": 601,
+    "stackoverflow.blog": 601,
+    "stanford.edu": 28,
+    "stripe.com": 639,
+    "target.com": 602,
+    "telegram.org": 1,
+    "theguardian.com": 314,
+    "ubuntu.com": 601,
+    "un.org": 1,
+    "unicef.org": 602,
+    "usa.gov": 601,
+    "vietcombank.com.vn": 601,
+    "vietnamairlines.com": 1,
+    "vietnamnet.vn": 950,
+    "vinamilk.com.vn": 35,
+    "vnua.edu.vn": 600,
+    "walmart.com": 602,
+    "whatsapp.com": 97,
+    "who.int": 601,
+    "worldbank.org": 602,
+    "zoom.com": 151
+  },
+  "tranco_rows": 1000000,
+  "tranco_sha256": "62cbf5f758d753614b42dac7163b9f11d71b452e30a9622a9194bdb3228fd803",
+  "tranco_source": "https://tranco-list.eu/top-1m.csv.zip",
+  "tranco_last_modified": "2026-12-24T22:21:16Z",
+  "collection_reports": [
+    {
+      "domain": "chatgpt.com",
+      "hosts": [
+        "chatgpt.com"
+      ],
+      "sitemaps_read": 3,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "google.org",
+      "hosts": [
+        "www.google.org"
+      ],
+      "sitemaps_read": 1,
+      "errors": [],
+      "collected": 28
+    },
+    {
+      "domain": "ibm.com",
+      "hosts": [
+        "www.ibm.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.ibm.com robots HTTP Error 403: Forbidden",
+        "https://www.ibm.com/sitemap.xml HTTP Error 403: Forbidden"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "python.org",
+      "hosts": [
+        "www.python.org",
+        "docs.python.org"
+      ],
+      "sitemaps_read": 1,
+      "errors": [
+        "https://www.python.org/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 7
+    },
+    {
+      "domain": "oracle.com",
+      "hosts": [
+        "www.oracle.com",
+        "docs.oracle.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.oracle.com robots HTTP Error 403: Forbidden",
+        "docs.oracle.com robots HTTP Error 403: Forbidden",
+        "https://www.oracle.com/sitemap.xml HTTP Error 403: Forbidden",
+        "https://docs.oracle.com/sitemap.xml HTTP Error 403: Forbidden"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "github.com",
+      "hosts": [
+        "github.com",
+        "docs.github.com"
+      ],
+      "sitemaps_read": 1,
+      "errors": [
+        "https://github.com/sitemap.xml HTTP Error 406: Not Acceptable",
+        "https://docs.github.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 372
+    },
+    {
+      "domain": "intel.com",
+      "hosts": [
+        "www.intel.com"
+      ],
+      "sitemaps_read": 5,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "mozilla.org",
+      "hosts": [
+        "www.mozilla.org",
+        "developer.mozilla.org",
+        "support.mozilla.org"
+      ],
+      "sitemaps_read": 5,
+      "errors": [
+        "https://www.mozilla.org/sitemap.xml HTTP Error 404: Not Found",
+        "https://support.mozilla.org/sitemap.xml not well-formed (invalid token): line 14, column 4"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "openai.com",
+      "hosts": [
+        "openai.com",
+        "help.openai.com",
+        "platform.openai.com"
+      ],
+      "sitemaps_read": 6,
+      "errors": [
+        "https://help.openai.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 146
+    },
+    {
+      "domain": "cloudflare.com",
+      "hosts": [
+        "www.cloudflare.com",
+        "developers.cloudflare.com"
+      ],
+      "sitemaps_read": 8,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "debian.org",
+      "hosts": [
+        "www.debian.org"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.debian.org robots HTTP Error 404: Not Found",
+        "https://www.debian.org/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "stackoverflow.blog",
+      "hosts": [
+        "stackoverflow.blog"
+      ],
+      "sitemaps_read": 1,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "nvidia.com",
+      "hosts": [
+        "www.nvidia.com"
+      ],
+      "sitemaps_read": 5,
+      "errors": [
+        "https://www.nvidia.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "adobe.com",
+      "hosts": [
+        "www.adobe.com",
+        "helpx.adobe.com"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "w3.org",
+      "hosts": [
+        "www.w3.org"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.w3.org/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "microsoft.com",
+      "hosts": [
+        "www.microsoft.com",
+        "learn.microsoft.com",
+        "support.microsoft.com"
+      ],
+      "sitemaps_read": 10,
+      "errors": [
+        "https://www.microsoft.com/store/microsoft-365-subscriptions-01.xml size cap",
+        "https://www.microsoft.com/store/microsoft-office-apps-01.xml size cap"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "apple.com",
+      "hosts": [
+        "www.apple.com",
+        "support.apple.com",
+        "developer.apple.com"
+      ],
+      "sitemaps_read": 11,
+      "errors": [
+        "https://www.apple.com/be-nl/shop/sitemaps/filtercategory.xml size cap"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "nytimes.com",
+      "hosts": [
+        "www.nytimes.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.nytimes.com robots HTTP Error 403: Forbidden",
+        "https://www.nytimes.com/sitemap.xml HTTP Error 403: Forbidden"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "samsung.com",
+      "hosts": [
+        "www.samsung.com"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "kubernetes.io",
+      "hosts": [
+        "kubernetes.io"
+      ],
+      "sitemaps_read": 5,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "canonical.com",
+      "hosts": [
+        "canonical.com"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "un.org",
+      "hosts": [
+        "www.un.org"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.un.org/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "theguardian.com",
+      "hosts": [
+        "www.theguardian.com"
+      ],
+      "sitemaps_read": 1,
+      "errors": [
+        "https://www.theguardian.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 312
+    },
+    {
+      "domain": "ubuntu.com",
+      "hosts": [
+        "ubuntu.com"
+      ],
+      "sitemaps_read": 11,
+      "errors": [
+        "https://ubuntu.com/robotics/docs/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 601
+    },
+    {
+      "domain": "nih.gov",
+      "hosts": [
+        "www.nih.gov"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.nih.gov robots HTTP Error 403: Forbidden",
+        "https://www.nih.gov/sitemap.xml HTTP Error 403: Forbidden"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "unicef.org",
+      "hosts": [
+        "www.unicef.org"
+      ],
+      "sitemaps_read": 5,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "google.com",
+      "hosts": [
+        "www.google.com",
+        "support.google.com",
+        "developers.google.com",
+        "blog.google"
+      ],
+      "sitemaps_read": 5,
+      "errors": [
+        "blog.google robots outside org",
+        "https://www.google.com/grants/sitemap.xml syntax error: line 1, column 0",
+        "https://support.google.com/sitemap.xml syntax error: line 1, column 0",
+        "https://developers.google.com/sitemap_1_of_40.xml The read operation timed out",
+        "https://developers.google.com/sitemap_20_of_40.xml The read operation timed out",
+        "https://developers.google.com/sitemap_16_of_40.xml The read operation timed out",
+        "https://developers.google.com/sitemap_27_of_40.xml The read operation timed out"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "usa.gov",
+      "hosts": [
+        "www.usa.gov"
+      ],
+      "sitemaps_read": 1,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "worldbank.org",
+      "hosts": [
+        "www.worldbank.org"
+      ],
+      "sitemaps_read": 5,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "reuters.com",
+      "hosts": [
+        "www.reuters.com"
+      ],
+      "sitemaps_read": 6,
+      "errors": [
+        "https://www.reuters.com/arc/outboundfeeds/sitemap-index/?outputType=xml HTTP Error 401: Unauthorized",
+        "https://www.reuters.com/arc/outboundfeeds/sitemap-jp-index/?outputType=xml HTTP Error 401: Unauthorized",
+        "https://www.reuters.com/arc/outboundfeeds/news-sitemap-index/?outputType=xml HTTP Error 401: Unauthorized",
+        "https://www.reuters.com/arc/outboundfeeds/sitemap-plj-index/?outputType=xml HTTP Error 401: Unauthorized",
+        "https://www.reuters.com/arc/outboundfeeds/sitemap-index/pictures/?outputType=xml HTTP Error 401: Unauthorized",
+        "https://www.reuters.com/arc/outboundfeeds/topic-sitemap/?outputType=xml HTTP Error 401: Unauthorized"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "docker.com",
+      "hosts": [
+        "www.docker.com",
+        "docs.docker.com"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "cdc.gov",
+      "hosts": [
+        "www.cdc.gov"
+      ],
+      "sitemaps_read": 5,
+      "errors": [
+        "https://www.cdc.gov/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 49
+    },
+    {
+      "domain": "mit.edu",
+      "hosts": [
+        "www.mit.edu"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.mit.edu/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "noaa.gov",
+      "hosts": [
+        "www.noaa.gov"
+      ],
+      "sitemaps_read": 4,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "ox.ac.uk",
+      "hosts": [
+        "www.ox.ac.uk"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.ox.ac.uk robots HTTP Error 403: Forbidden",
+        "https://www.ox.ac.uk/sitemap.xml HTTP Error 403: Forbidden"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "stanford.edu",
+      "hosts": [
+        "www.stanford.edu"
+      ],
+      "sitemaps_read": 1,
+      "errors": [],
+      "collected": 28
+    },
+    {
+      "domain": "bbc.com",
+      "hosts": [
+        "www.bbc.com"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 751
+    },
+    {
+      "domain": "apnews.com",
+      "hosts": [
+        "apnews.com"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "nasa.gov",
+      "hosts": [
+        "www.nasa.gov"
+      ],
+      "sitemaps_read": 5,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "khanacademy.org",
+      "hosts": [
+        "www.khanacademy.org"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.khanacademy.org/sitemap.xml syntax error: line 1, column 0"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "gov.uk",
+      "hosts": [
+        "www.gov.uk"
+      ],
+      "sitemaps_read": 5,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "visa.com",
+      "hosts": [
+        "www.visa.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.visa.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "who.int",
+      "hosts": [
+        "www.who.int"
+      ],
+      "sitemaps_read": 5,
+      "errors": [
+        "https://www.who.int/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 601
+    },
+    {
+      "domain": "cam.ac.uk",
+      "hosts": [
+        "www.cam.ac.uk"
+      ],
+      "sitemaps_read": 3,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "paypal.com",
+      "hosts": [
+        "www.paypal.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.paypal.com/paypal-sitemap-index.xml external redirect",
+        "https://www.paypal.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "coursera.org",
+      "hosts": [
+        "www.coursera.org"
+      ],
+      "sitemaps_read": 5,
+      "errors": [],
+      "collected": 750
+    },
+    {
+      "domain": "sony.com",
+      "hosts": [
+        "www.sony.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.sony.com robots HTTP Error 403: Forbidden",
+        "https://www.sony.com/sitemap.xml HTTP Error 403: Forbidden"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "cnn.com",
+      "hosts": [
+        "www.cnn.com"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "harvard.edu",
+      "hosts": [
+        "www.harvard.edu"
+      ],
+      "sitemaps_read": 12,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "ikea.com",
+      "hosts": [
+        "www.ikea.com"
+      ],
+      "sitemaps_read": 3,
+      "errors": [
+        "https://www.ikea.com/sitemaps/catalogfilter-sl-SI_1.xml size cap",
+        "https://www.ikea.com/sitemaps/prod-sk-SK_3.xml size cap",
+        "https://www.ikea.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 26
+    },
+    {
+      "domain": "mastercard.com",
+      "hosts": [
+        "www.mastercard.com"
+      ],
+      "sitemaps_read": 5,
+      "errors": [
+        "https://www.mastercard.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "linkedin.com",
+      "hosts": [
+        "www.linkedin.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.linkedin.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "booking.com",
+      "hosts": [
+        "www.booking.com"
+      ],
+      "sitemaps_read": 8,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "stripe.com",
+      "hosts": [
+        "stripe.com",
+        "docs.stripe.com"
+      ],
+      "sitemaps_read": 6,
+      "errors": [
+        "https://stripe.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 640
+    },
+    {
+      "domain": "adidas.com",
+      "hosts": [
+        "www.adidas.com"
+      ],
+      "sitemaps_read": 7,
+      "errors": [],
+      "collected": 602
+    },
+    {
+      "domain": "telegram.org",
+      "hosts": [
+        "telegram.org",
+        "core.telegram.org"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "telegram.org robots HTTP Error 404: Not Found",
+        "core.telegram.org robots HTTP Error 404: Not Found",
+        "https://telegram.org/sitemap.xml HTTP Error 404: Not Found",
+        "https://core.telegram.org/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "whatsapp.com",
+      "hosts": [
+        "www.whatsapp.com",
+        "faq.whatsapp.com"
+      ],
+      "sitemaps_read": 1,
+      "errors": [
+        "faq.whatsapp.com robots size cap",
+        "https://www.whatsapp.com/sitemap/www_whatsapp_com_sitemap.xml.gz HTTP Error 403: Forbidden",
+        "https://faq.whatsapp.com/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 97
+    },
+    {
+      "domain": "canada.ca",
+      "hosts": [
+        "www.canada.ca"
+      ],
+      "sitemaps_read": 4,
+      "errors": [
+        "https://www.canada.ca/fr/agence-consommation-matiere-financiere.sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "signal.org",
+      "hosts": [
+        "signal.org",
+        "support.signal.org"
+      ],
+      "sitemaps_read": 1,
+      "errors": [
+        "signal.org robots HTTP Error 404: Not Found",
+        "https://signal.org/sitemap.xml HTTP Error 404: Not Found",
+        "https://support.signal.org/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "target.com",
+      "hosts": [
+        "www.target.com"
+      ],
+      "sitemaps_read": 10,
+      "errors": [
+        "https://www.target.com/c/sitemap_0001.xml.gz <urlopen error timed out>"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "tuoitre.vn",
+      "hosts": [
+        "tuoitre.vn"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "tuoitre.vn robots <urlopen error timed out>",
+        "https://tuoitre.vn/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "netflix.com",
+      "hosts": [
+        "www.netflix.com",
+        "help.netflix.com"
+      ],
+      "sitemaps_read": 4,
+      "errors": [
+        "https://www.netflix.com/sitemap/title/82769700 <urlopen error timed out>",
+        "https://www.netflix.com/sitemap.xml syntax error: line 1, column 0",
+        "https://help.netflix.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "walmart.com",
+      "hosts": [
+        "www.walmart.com"
+      ],
+      "sitemaps_read": 10,
+      "errors": [
+        "https://www.walmart.com/sitemap_store_dept.xml <urlopen error timed out>",
+        "https://www.walmart.com/sitemap_tp_legacy.xml <urlopen error timed out>"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "thanhnien.vn",
+      "hosts": [
+        "thanhnien.vn"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "thanhnien.vn robots <urlopen error timed out>",
+        "https://thanhnien.vn/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "vietnamplus.vn",
+      "hosts": [
+        "www.vietnamplus.vn"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "www.vietnamplus.vn robots <urlopen error timed out>",
+        "https://www.vietnamplus.vn/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "vietnamairlines.com",
+      "hosts": [
+        "www.vietnamairlines.com"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "https://www.vietnamairlines.com/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "vtv.vn",
+      "hosts": [
+        "vtv.vn"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "vtv.vn robots <urlopen error timed out>",
+        "https://vtv.vn/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "nike.com",
+      "hosts": [
+        "www.nike.com"
+      ],
+      "sitemaps_read": 8,
+      "errors": [
+        "https://www.nike.com/sitemap-v2-pdp-de-ch.xml size cap",
+        "https://www.nike.com/sitemap-v2-pdp-en-jp.xml <urlopen error timed out>",
+        "https://www.nike.com/sitemap-v2-pdp-en-ca.xml <urlopen error timed out>",
+        "https://www.nike.com/sitemap-v2-pdp-it-ch.xml size cap"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "chinhphu.vn",
+      "hosts": [
+        "chinhphu.vn",
+        "baochinhphu.vn"
+      ],
+      "sitemaps_read": 0,
+      "errors": [
+        "baochinhphu.vn robots outside org",
+        "https://chinhphu.vn/sitemap.xml HTTP Error 404: Not Found"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "vietcombank.com.vn",
+      "hosts": [
+        "www.vietcombank.com.vn"
+      ],
+      "sitemaps_read": 1,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "vietteltelecom.vn",
+      "hosts": [
+        "vietteltelecom.vn"
+      ],
+      "sitemaps_read": 1,
+      "errors": [],
+      "collected": 0
+    },
+    {
+      "domain": "vnu.edu.vn",
+      "hosts": [
+        "vnu.edu.vn"
+      ],
+      "sitemaps_read": 1,
+      "errors": [],
+      "collected": 0
+    },
+    {
+      "domain": "vnua.edu.vn",
+      "hosts": [
+        "vnua.edu.vn"
+      ],
+      "sitemaps_read": 2,
+      "errors": [],
+      "collected": 601
+    },
+    {
+      "domain": "vnexpress.net",
+      "hosts": [
+        "vnexpress.net"
+      ],
+      "sitemaps_read": 1,
+      "errors": [
+        "https://vnexpress.net/articles-2006-sitemap.xml?m=7&d=23 <urlopen error timed out>",
+        "https://vnexpress.net/articles-2009-sitemap.xml?m=9&d=15 not well-formed (invalid token): line 43, column 62",
+        "https://vnexpress.net/articles-2004-sitemap.xml?m=2&d=28 not well-formed (invalid token): line 43, column 62",
+        "https://vnexpress.net/articles-2024-sitemap.xml?m=10&d=2 not well-formed (invalid token): line 43, column 62",
+        "https://vnexpress.net/google-news-sitemap.xml not well-formed (invalid token): line 43, column 62"
+      ],
+      "collected": 0
+    },
+    {
+      "domain": "fpt.com",
+      "hosts": [
+        "fpt.com"
+      ],
+      "sitemaps_read": 2,
+      "errors": [],
+      "collected": 600
+    },
+    {
+      "domain": "vietnamnet.vn",
+      "hosts": [
+        "vietnamnet.vn"
+      ],
+      "sitemaps_read": 4,
+      "errors": [
+        "vietnamnet.vn robots <urlopen error timed out>",
+        "https://vietnamnet.vn/sitemap-article-06-2022-03.xml not well-formed (invalid token): line 1, column 293219"
+      ],
+      "collected": 600
+    },
+    {
+      "domain": "vinamilk.com.vn",
+      "hosts": [
+        "www.vinamilk.com.vn"
+      ],
+      "sitemaps_read": 2,
+      "errors": [
+        "https://www.vinamilk.com.vn/sitemap.xml not well-formed (invalid token): line 5, column 39"
+      ],
+      "collected": 34
+    },
+    {
+      "domain": "zoom.com",
+      "hosts": [
+        "www.zoom.com",
+        "support.zoom.com"
+      ],
+      "sitemaps_read": 5,
+      "errors": [
+        "https://www.zoom.com/sitemap_index.xml <urlopen error timed out>",
+        "https://www.zoom.com/sitemap.xml <urlopen error timed out>",
+        "https://support.zoom.com/sitemap.xml not well-formed (invalid token): line 184, column 27"
+      ],
+      "collected": 150
+    },
+    {
+      "domain": "spotify.com",
+      "hosts": [
+        "www.spotify.com",
+        "support.spotify.com"
+      ],
+      "sitemaps_read": 10,
+      "errors": [
+        "https://www.spotify.com/dz-ar/sitemap_marketing/sitemap.xml <urlopen error timed out>",
+        "https://www.spotify.com/bf-en/sitemap_marketing/sitemap.xml <urlopen error timed out>"
+      ],
+      "collected": 600
+    }
+  ]
+}

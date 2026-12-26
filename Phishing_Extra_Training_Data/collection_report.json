@@ -1,0 +1,45 @@
+{
+  "total": 26453,
+  "counts_by_label": {
+    "0": 15717,
+    "1": 10736
+  },
+  "duplicate_normalized_keys": 0,
+  "test_group_overlap": 0,
+  "base_raw_rows": 758882,
+  "existing_key_overlap": 0,
+  "collection_utc": "2026-12-26T07:29:18.549226+00:00",
+  "crawl_jobs_read": 244,
+  "sources": {
+    "ROR_official_website_directory_published": 9243,
+    "PhishTank_verified_online": 10736,
+    "GSA_site_scanning_official_scan_target_same_domain": 1305,
+    "GSA_site_scanning_official_scan_http200": 4103,
+    "GSA_site_scanning_official_scan_canonical_metadata": 184,
+    "ROR_official_website_homepage_link": 745,
+    "GSA_site_scanning_official_scan_og_metadata": 131,
+    "ROR_official_website_homepage_http200": 6
+  },
+  "by_label": {
+    "0": {
+      "http": 7914,
+      "https": 7803,
+      "short_path": 6724,
+      "non_www_subdomain": 6262,
+      "unranked_group": 10373,
+      "unranked_subdomain_short_path": 505,
+      "distinct_groups": 9616,
+      "distinct_countries_metadata": 204
+    },
+    "1": {
+      "http": 0,
+      "https": 10736,
+      "short_path": 4168,
+      "non_www_subdomain": 2642,
+      "unranked_group": 8371,
+      "unranked_subdomain_short_path": 326,
+      "distinct_groups": 8247,
+      "distinct_countries_metadata": 0
+    }
+  }
+}
