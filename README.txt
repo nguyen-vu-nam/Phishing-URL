@@ -36,11 +36,33 @@ bước 2 :  train model
     
 4. Ngưỡng phân loại
 
+    - Ví dụ ngưỡng mặc định của model sau khi tối ưu (có thể thay đổi khi train lại):
     - Điểm phishing : Dưới 24,10% _ Kết quả : An toàn.
     - Điểm phishing : Từ 24,10% đến dưới 67,30% _ Kết quả : Chưa đủ an toàn.
     - Điểm phishing : Từ 67,30% trở lên _ Kết quả : Nguy hiểm – Phishing.
     - optimize_threshold.py:  sử dụng thuật toán Grid Search (tìm kiếm trên lưới) tự động tìm kiếm hàng nghìn cặp ngưỡng ,vhương trình tạo khoảng 1.001 giá trị ngưỡng từ 0 đến 1, với bước xấp xỉ 0,001.
     - Các ngưỡng trên đã được lưu trong model nên không cần viết lại điều kiện phân loại.
+
+    - Có thể truyền thêm hai tham số at và ps vào model.predict_risk() để đặt ngưỡng riêng theo đơn vị phần trăm:
+        + at: ngưỡng an toàn.
+        + ps: ngưỡng nguy hiểm.
+
+    - Nếu không truyền at và ps, hoặc cả hai đều là None, model sử dụng ngưỡng mặc định đã lưu sau khi chạy optimize_threshold.py.
+
+        result = model.predict_risk([url])[0]
+
+    - Nếu muốn dùng ngưỡng riêng, ví dụ:
+
+        at = 40
+        ps = 70
+        result = model.predict_risk([url], at=at, ps=ps)[0]
+
+        + Điểm phishing từ 0% đến 40%: An toàn.
+        + Điểm phishing trên 40% đến dưới 70%: Chưa đủ an toàn.
+        + Điểm phishing từ 70% đến 100%: Nguy hiểm – Phishing.
+
+    - Phải truyền cả hai tham số và đảm bảo 0 <= at < ps <= 100.
+    - Ngưỡng riêng chỉ áp dụng cho lần gọi hàm, không thay đổi model.pkl, điểm dự đoán hay ngưỡng mặc định. Không cần train lại khi thay đổi at và ps.
 
 5. Code sử dụng hoàn chỉnh 
     - được viết tronng test.py

@@ -273,9 +273,30 @@ class URLPipeline(Pipeline):
         scores = self.predict_proba(X, **params)[:, list(self.classes_).index(1)]
         return (scores >= self.decision_threshold).astype(int)
 
-    def predict_risk(self, X):
+    def predict_risk(self, X, at=None, ps=None):
+        """Return 3 risk levels.
+
+        With no overrides, use thresholds saved on the model by training or
+        optimize_threshold.py. Optional at/ps are percentages (0..100) and
+        apply only to this call, without changing the saved model thresholds.
+        """
+        if (at is None) != (ps is None):
+            raise ValueError("Phải truyền cả at và ps, hoặc để cả hai là None.")
+
         scores = self.predict_proba(X)[:, list(self.classes_).index(1)]
-        return risk_from_scores(scores, self.safe_threshold, self.danger_threshold)
+        if at is None:
+            return risk_from_scores(scores, self.safe_threshold, self.danger_threshold)
+
+        at = float(at)
+        ps = float(ps)
+        if not (0 <= at < ps <= 100):
+            raise ValueError("Ngưỡng phải thỏa 0 <= at < ps <= 100.")
+
+        return np.select(
+            [scores <= at / 100.0, scores >= ps / 100.0],
+            [RISK_NAMES[0], RISK_NAMES[2]],
+            default=RISK_NAMES[1],
+        )
 
 
 def report_by_structure(data, pred):
